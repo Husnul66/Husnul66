@@ -28,7 +28,7 @@ I am a passionate Computer engineering student and data enthusiast who loves tra
 **Automation, Scraping & Architecture**
 ![Web Scraping](https://img.shields.io/badge/Web_Scraping-FF6C37?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white)
-![Microprocessors](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+
 
 ---
 

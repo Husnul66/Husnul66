@@ -3,7 +3,7 @@
 <h3 align="center">AI & Backend Developer | Autonomous Systems Enthusiast</h3>
 
 <p align="center">
-  <b>EN:</b> I am a 3rd-year Computer Engineering student at Fırat University. I am passionate about building modern backend architectures, developing autonomous AI agents, and creating intelligent automations.<br><br>
+  <b>EN:</b> I am a 4rd-year Computer Engineering student at Fırat University. I am passionate about building modern backend architectures, developing autonomous AI agents, and creating intelligent automations.<br><br>
   <b>TR:</b> Fırat Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Modern backend mimarileri kurmaktan, otonom yapay zeka ajanları (AI Agents) ve veri odaklı otomasyonlar geliştirmekten keyif alıyorum.
 </p>
 
